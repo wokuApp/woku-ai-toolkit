@@ -10,7 +10,7 @@ It bundles:
 - The **woku skill**, which primes the agent with the method and tells it to call `woku_guide` first.
 - The **woku SDK skills** for JavaScript (`@wokuapp/sdk`) and Python (`woku`), so the agent can build server-side woku integrations in code (create tools, send surveys, read responses, drive tickets and action plans) over the public `/v1` API.
 
-The live `tools/list` response is authoritative. The catalog covers journeys, folders, feedback instruments, clients, trackers, instrument reports and action plans. Data Studio and support tickets are Corporate capabilities.
+The live `tools/list` response is authoritative. The catalog covers journeys, folders, feedback instruments, clients, trackers, instrument reports and action plans. Support tickets are a Corporate capability; Data Studio is available on every plan.
 
 ## Install
 

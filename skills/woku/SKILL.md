@@ -97,7 +97,7 @@ Read-only tools of the `invitations` toolset show the invitations the company se
 - `list_invitations_by_tool` gives, per tool, the invitations sent by email and by WhatsApp, the ones not sent and the answered ones.
 - `list_invitation_recipients` lists who got a tool's invitations and what happened to each one; use `status: "invited"` to find who has not answered yet before proposing a reminder with the `send_*` tools.
 
-Tickets use email destinations; plans use groups of platform users. Tickets and
-Data Studio are Corporate capabilities. Do not expose retired reports, alerts,
-goals, data-source or data-flow management through examples; instrument reports
-and survey flows remain available.
+Tickets use email destinations; plans use groups of platform users. Tickets are
+a Corporate capability; Data Studio is available on every plan. Do not expose
+retired reports, alerts, goals, data-source or data-flow management through
+examples; instrument reports and survey flows remain available.
