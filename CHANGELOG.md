@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.2
+
+Data Studio is available on every plan (DA-0074). The README and the woku skill no longer list it as a Corporate capability; support tickets stay Corporate.
+
 ## 0.7.1
 
 README only. ChatGPT users install the official woku plugin from the ChatGPT plugin directory; developer mode is no longer needed. No skill changes.
